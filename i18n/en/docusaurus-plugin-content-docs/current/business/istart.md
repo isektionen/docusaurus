@@ -3,7 +3,7 @@ pagination_next: event/cmi
 ---
 # iStart
 
-### What is iStart - KTH Entrepreneurship Society?
+### What is iStart?
 
 Stockholm produces the second highest number of unicorn companies (startups valued at over one billion dollars) per capita in the world, after Silicon Valley, according to the OECD. This makes Stockholm one of the world’s leading places for anyone interested in entrepreneurship and innovation!
 
